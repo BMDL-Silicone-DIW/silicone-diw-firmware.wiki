@@ -18,8 +18,8 @@ This section is for potential developers and contributors of this wiki.
 
 - Since for this wiki repo, there is only changes related to documentation (`docs` type). As a result, commit types in this wiki repo include:
   - `add`: Add a new page
-  - `modify`: Modify an existing page
-  - `delete`: Delete an exisitng page
+  - `mod`: Modify an existing page
+  - `del`: Delete an exisitng page
 
 ### Page File Organization
 
